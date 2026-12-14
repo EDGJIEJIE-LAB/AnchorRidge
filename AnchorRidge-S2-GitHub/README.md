@@ -75,7 +75,6 @@ The project evaluated eight public datasets with a 720-step lookback and horizon
 | Weather | 0.240590 | 0.280264 | 0.352487 | 0.217482 |
 | **Overall** | **0.313774** | **0.338999** | **1.073366** | **0.309823** |
 
-S2 beat persistence on 28 tasks and matched it on all four Exchange horizons. S2's mean MSE was 1.28% higher than that of the original
 The ETT splits used 360/120/120 days. Other datasets used approximately 70%/10%/20% in chronological order. At every eligible test origin, the fitted model used only the preceding 720 observations. Errors were normalized by training standard deviations before averaging over origins, leads and channels. These are archived project results. This release contains the model and self-contained tests only.
 
 ## Tests
